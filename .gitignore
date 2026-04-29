@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets and Media
+data/
+media/
+*.csv
+
+# MLflow Tracking
+mlruns/
+*.db
+
+# Model Weights
+*.pt
+*.pth
+*.weights
+*.onnx
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# OS & Editor Files
+.DS_Store
+.vscode/
+.idea/
+*.swp
